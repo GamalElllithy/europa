@@ -60,7 +60,7 @@ export default function HiddenBeauty() {
           <div className="lg:col-span-4 flex flex-col gap-3">
             <p className="lede !text-[0.95rem]">{t(ui.hidden.intro, lang)}</p>
             <div className="flex items-center gap-3 text-[0.7rem] tracking-[0.2em] uppercase" style={{ color: 'var(--muted)' }}>
-              <span className="hz-num">{String(active + 1).padStart(2, '0')} / {String(hiddenPlaces.length).padStart(2, '0')}</span>
+              <span className="hz-num" dir="ltr">{String(active + 1).padStart(2, '0')} / {String(hiddenPlaces.length).padStart(2, '0')}</span>
               <span className="h-px w-10" style={{ background: 'var(--line-strong)' }} />
               <span>{t(ui.hidden.drag, lang)}</span>
             </div>
@@ -71,7 +71,7 @@ export default function HiddenBeauty() {
       <div ref={track} className="hz-track pb-20">
         {hiddenPlaces.map((p, i) => (
           <article key={p.id} className="hz-item" data-active={active === i}>
-            <img src={photo(p.photo)} alt={t(p.name, lang)} loading="lazy" />
+            <img src={photo(p.photo)} alt={t(p.name, lang)} loading={i < 4 ? 'eager' : 'lazy'} decoding="async" />
             <div className="hz-cap">
               <div className="flex items-center justify-between">
                 <span className="hz-num">{String(i + 1).padStart(2, '0')}</span>
