@@ -385,7 +385,7 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 @media (max-width: 900px) { .masonry { columns: 2; } }
 
 /* ============ LIGHTBOX ============ */
-.lb { position: fixed; inset: 0; z-index: 90; background: rgba(8, 11, 9, 0.94); display: grid; place-items: center; padding: 2rem; }
+.lb { position: fixed; inset: 0; z-index: 90; background: rgba(8, 11, 9, 0.94); display: grid; place-items: center; padding: 2rem; overscroll-behavior: contain; }
 .lb img { max-width: min(92vw, 1300px); max-height: 84vh; object-fit: contain; }
 .lb-close { position: absolute; top: 1.5rem; inset-inline-end: 1.5rem; color: #f7f3e9; }
 
@@ -393,7 +393,7 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 .modal-scrim { position: fixed; inset: 0; z-index: 95; background: rgba(8, 11, 9, 0.7); backdrop-filter: blur(6px); }
 .modal {
   position: fixed; z-index: 96; inset-inline: 0; bottom: 0; top: 0; margin: auto;
-  width: min(1100px, 94vw); max-height: 90vh; overflow: auto;
+  width: min(1100px, 94vw); max-height: 90vh; overflow: auto; overscroll-behavior: contain; -webkit-overflow-scrolling: touch;
   background: var(--bg); color: var(--fg); border: 1px solid var(--line);
 }
 

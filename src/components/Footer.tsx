@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { ArrowUp, X } from 'lucide-react';
 import { useApp } from '../context/AppContext';
+import { useOverlay } from '../lib/motion';
 import { ui, t } from '../i18n/ui';
 import { journey } from '../data/cultures';
 import { landmarks } from '../data/landmarks';
@@ -8,6 +9,7 @@ import { landmarks } from '../data/landmarks';
 export default function Footer() {
   const { lang } = useApp();
   const [credits, setCredits] = useState(false);
+  useOverlay(credits, () => setCredits(false));
 
   return (
     <footer className="footer">

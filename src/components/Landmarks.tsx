@@ -1,11 +1,11 @@
-import { useState } from 'react';
+import { useRef, useState } from 'react';
 import { ArrowUpRight, X } from 'lucide-react';
 import { landmarks } from '../data/landmarks';
 import type { Landmark } from '../data/types';
 import { useApp } from '../context/AppContext';
 import { ui, t } from '../i18n/ui';
 import { photo } from '../lib/img';
-import { useReveal } from '../lib/motion';
+import { useOverlay, useReveal } from '../lib/motion';
 
 const layout = [
   'lg:col-span-7 h-[clamp(19rem,34vw,30rem)]',
@@ -24,6 +24,8 @@ export default function Landmarks() {
   const { lang } = useApp();
   const ref = useReveal<HTMLDivElement>();
   const [open, setOpen] = useState<Landmark | null>(null);
+  const down = useRef<{ x: number; y: number } | null>(null);
+  useOverlay(!!open, () => setOpen(null));
 
   return (
     <section id="landmarks" className="section" ref={ref} style={{ background: 'color-mix(in srgb, var(--fg) 3%, var(--bg))' }}>
@@ -45,7 +47,12 @@ export default function Landmarks() {
             <button
               key={l.id}
               data-reveal
-              onClick={() => setOpen(l)}
+              onPointerDown={(e) => { down.current = { x: e.clientX, y: e.clientY }; }}
+              onClick={(e) => {
+                const d = down.current;
+                if (d && Math.hypot(e.clientX - d.x, e.clientY - d.y) > 10) return;
+                setOpen(l);
+              }}
               className={`lm ${layout[i]} group`}
             >
               <img src={photo(l.photo)} alt={t(l.name, lang)} loading={i < 3 ? 'eager' : 'lazy'} />

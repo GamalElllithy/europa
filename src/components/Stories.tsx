@@ -1,16 +1,18 @@
-import { useState } from 'react';
+import { useRef, useState } from 'react';
 import { ArrowUpRight, X } from 'lucide-react';
 import { stories } from '../data/cultures';
 import type { Story } from '../data/types';
 import { useApp } from '../context/AppContext';
 import { ui, t } from '../i18n/ui';
 import { photo } from '../lib/img';
-import { useReveal } from '../lib/motion';
+import { useOverlay, useReveal } from '../lib/motion';
 
 export default function Stories() {
   const { lang } = useApp();
   const ref = useReveal<HTMLDivElement>();
   const [open, setOpen] = useState<Story | null>(null);
+  const down = useRef<{ x: number; y: number } | null>(null);
+  useOverlay(!!open, () => setOpen(null));
 
   return (
     <section id="stories" className="section" ref={ref}>
@@ -32,7 +34,12 @@ export default function Stories() {
             key={s.id}
             data-reveal
             className="story group cursor-pointer"
-            onClick={() => setOpen(s)}
+            onPointerDown={(e) => { down.current = { x: e.clientX, y: e.clientY }; }}
+            onClick={(e) => {
+              const d = down.current;
+              if (d && Math.hypot(e.clientX - d.x, e.clientY - d.y) > 10) return;
+              setOpen(s);
+            }}
           >
             <div className={`lg:col-span-5 ${i % 2 ? 'lg:order-2' : ''}`}>
               <div className="media" style={{ height: 'clamp(12rem,22vw,20rem)' }}>

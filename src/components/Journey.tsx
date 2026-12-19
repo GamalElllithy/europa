@@ -4,13 +4,14 @@ import { journey } from '../data/cultures';
 import { useApp } from '../context/AppContext';
 import { ui, t } from '../i18n/ui';
 import { photo } from '../lib/img';
-import { useReveal } from '../lib/motion';
+import { useOverlay, useReveal } from '../lib/motion';
 
 export default function Journey() {
   const { lang } = useApp();
   const ref = useReveal<HTMLDivElement>();
   const [filter, setFilter] = useState<string>('all');
   const [idx, setIdx] = useState<number | null>(null);
+  useOverlay(idx !== null, () => setIdx(null));
 
   const cats = useMemo(() => {
     const set = new Map<string, { en: string; ar: string }>();

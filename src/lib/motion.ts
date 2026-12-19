@@ -30,6 +30,43 @@ export function useSmoothScroll(enabled: boolean) {
   }, [enabled]);
 }
 
+export function useOverlay(open: boolean, onClose: () => void) {
+  const closeRef = useRef(onClose);
+  closeRef.current = onClose;
+  useEffect(() => {
+    if (!open) return;
+    const body = document.body;
+    const root = document.documentElement;
+    const prevOverflow = body.style.overflow;
+    const prevRootOverflow = root.style.overflow;
+    const prevOverscroll = root.style.overscrollBehavior;
+    body.style.overflow = 'hidden';
+    root.style.overflow = 'hidden';
+    root.style.overscrollBehavior = 'none';
+    lenis?.stop();
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') closeRef.current();
+    };
+    window.addEventListener('keydown', onKey);
+    const inOverlay = (t: EventTarget | null) =>
+      t instanceof Element && !!t.closest('.modal, .lb');
+    const onWheel = (e: WheelEvent) => { if (!inOverlay(e.target)) e.preventDefault(); };
+    const onTouch = (e: TouchEvent) => { if (!inOverlay(e.target)) e.preventDefault(); };
+    window.addEventListener('wheel', onWheel, { passive: false });
+    window.addEventListener('touchmove', onTouch, { passive: false });
+    return () => {
+      window.removeEventListener('keydown', onKey);
+      window.removeEventListener('wheel', onWheel);
+      window.removeEventListener('touchmove', onTouch);
+      body.style.overflow = prevOverflow;
+      root.style.overflow = prevRootOverflow;
+      root.style.overscrollBehavior = prevOverscroll;
+      lenis?.start();
+      ScrollTrigger.refresh();
+    };
+  }, [open]);
+}
+
 export function useReveal<T extends HTMLElement>(opts?: { y?: number; stagger?: number; delay?: number }) {
   const ref = useRef<T | null>(null);
   useEffect(() => {
