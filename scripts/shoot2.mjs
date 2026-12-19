@@ -1,0 +1,17 @@
+import { chromium } from 'playwright';
+const OUT='/downloads/europa'; const URL='http://localhost:4173/';
+const errors=[];
+const b=await chromium.launch();
+const shot=async(name,opts,fn)=>{const c=await b.newContext(opts);const p=await c.newPage();
+ p.on('console',m=>{if(m.type()==='error')errors.push(name+': '+m.text())});
+ p.on('pageerror',e=>errors.push(name+' PAGEERROR: '+e.message));
+ await p.goto(URL,{waitUntil:'networkidle'}); await p.waitForTimeout(3400); if(fn)await fn(p);
+ await p.screenshot({path:`${OUT}/${name}.png`}); await c.close();};
+const d={viewport:{width:1440,height:900},deviceScaleFactor:1};
+const m={viewport:{width:390,height:844},deviceScaleFactor:2,isMobile:true,hasTouch:true};
+await shot('01-hero-desktop-light',d);
+await shot('04-hero-mobile-ar',m,async p=>{await p.click('button[aria-label="Switch language"]');await p.waitForTimeout(3000);});
+await shot('05-discover-desktop',d,async p=>{await p.evaluate(()=>document.getElementById('discover')?.scrollIntoView());await p.waitForTimeout(2400);});
+await shot('07-dark-cultures',d,async p=>{await p.click('button[aria-label="Switch colour mode"]');await p.waitForTimeout(600);await p.evaluate(()=>document.getElementById('cultures')?.scrollIntoView());await p.waitForTimeout(2400);});
+await b.close();
+console.log(errors.length?'ERRORS '+errors.join(' | '):'no console errors');

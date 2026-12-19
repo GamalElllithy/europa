@@ -1,0 +1,287 @@
+{
+  "hero-dolomites": {
+    "article": "Dolomites",
+    "file": "Faloria_Cortina_d'Ampezzo_10.jpg",
+    "bytes": 2614011,
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "kallerna",
+    "credit": "Own work",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Faloria_Cortina_d%27Ampezzo_10.jpg"
+  },
+  "hero-hallstatt": {
+    "article": "Hallstatt",
+    "file": "Hallstatt_-_Zentrum_.JPG",
+    "bytes": 2512463,
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "C.Stadler/Bwag",
+    "credit": "Own work",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Hallstatt_-_Zentrum_.JPG"
+  },
+  "hero-prague": {
+    "article": "Prague",
+    "file": "Prague_(6365119737).jpg",
+    "bytes": 8965923,
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Moyan Brenn from Italy",
+    "credit": "Flickr",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Prague_(6365119737).jpg"
+  },
+  "hero-venice": {
+    "article": "Venice",
+    "file": "Venezia_aerial_view.jpg",
+    "bytes": 1937402,
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "kallerna",
+    "credit": "Own work",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Venezia_aerial_view.jpg"
+  },
+  "cat-architecture": {
+    "article": "Cologne Cathedral",
+    "file": "Kölner_Dom_-_Westfassade_2022_ohne_Gerüst-0968_b.jpg",
+    "bytes": 14526125,
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Raimond Spekking",
+    "credit": "This file was derived from: Kölner Dom - Westfassade 2022 ohne Gerüst-0968.jpg:",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:K%C3%B6lner_Dom_-_Westfassade_2022_ohne_Ger%C3%BCst-0968_b.jpg"
+  },
+  "country-netherlands": {
+    "article": "Amsterdam",
+    "file": "Imagen_de_los_canales_concéntricos_en_Ámsterdam.png",
+    "bytes": 9628591
+  },
+  "acropolis": {
+    "article": "Acropolis of Athens",
+    "file": "1029_Acropolis_of_Athens_in_Greece_at_night_Photo_by_Giles_Laurent.jpg",
+    "bytes": 2082700
+  },
+  "country-belgium": {
+    "article": "Brussels",
+    "file": "Grand_Place_Bruselas_2.jpg",
+    "bytes": 4988075
+  },
+  "culture-bavaria": {
+    "article": "Bavaria",
+    "file": "Flag_of_Bavaria_(lozengy).svg",
+    "bytes": 74769
+  },
+  "culture-flamenco": {
+    "article": "Flamenco",
+    "file": "Belen_maya.jpg",
+    "bytes": 61742
+  },
+  "region-east": {
+    "article": "Kraków",
+    "file": "Krakow_Rynek_Glowny_panorama_2.jpg",
+    "bytes": 1675453
+  },
+  "extra-lisbon": {
+    "article": "Lisbon",
+    "file": "Lisbon_(36831596786)_(cropped).jpg",
+    "bytes": 2011884
+  },
+  "culture-italian-food": {
+    "article": "Pasta",
+    "file": "(Pasta)_by_David_Adam_Kess_(pic.2).jpg",
+    "bytes": 2430059
+  },
+  "story-venice": {
+    "article": "Venice",
+    "file": "Venezia_aerial_view.jpg",
+    "bytes": 1937402
+  },
+  "colosseum": {
+    "article": "Colosseum",
+    "file": "Colosseo_2020.jpg",
+    "bytes": 3253096
+  },
+  "culture-gothic": {
+    "article": "Gothic architecture",
+    "file": "Wells_Cathedral_West_Front_Exterior,_UK_-_Diliff.jpg",
+    "bytes": 4115341
+  },
+  "dubrovnik": {
+    "article": "Dubrovnik",
+    "file": "The_walls_of_the_fortress_and_View_of_the_old_city._panorama.jpg",
+    "bytes": 7456485
+  },
+  "dolomites": {
+    "article": "Dolomites",
+    "file": "Faloria_Cortina_d'Ampezzo_10.jpg",
+    "bytes": 2614011
+  },
+  "austrian-alps": {
+    "article": "Tyrol (state)",
+    "file": "Flag_of_Tirol_and_Upper_Austria.svg",
+    "bytes": 2807
+  },
+  "schonbrunn": {
+    "article": "Schönbrunn Palace",
+    "file": "Wien_-_Schloss_Schönbrunn.JPG",
+    "bytes": 2942653
+  },
+  "culture-scandinavia": {
+    "article": "Midsummer",
+    "file": "Mittsommerfest_in_Norwegen,_Insel_Tysnes_IMG_4425WI.jpg",
+    "bytes": 1486011
+  },
+  "story-german-castles": {
+    "article": "Neuschwanstein Castle",
+    "file": "Schloss_Neuschwanstein_(45_mm).jpg",
+    "bytes": 3260072
+  },
+  "swiss-alps": {
+    "article": "Matterhorn",
+    "file": "Matterhorn_from_Domhütte_-_2.jpg",
+    "bytes": 1125387
+  },
+  "story-swiss-village": {
+    "article": "Lauterbrunnen",
+    "file": "1_lauterbrunnen_valley_wengen_2022.jpg",
+    "bytes": 3398309
+  },
+  "region-central": {
+    "article": "Hallstatt",
+    "file": "Hallstatt_-_Zentrum_.JPG",
+    "bytes": 2512463
+  },
+  "lake-brienz": {
+    "article": "Lake Brienz",
+    "file": "Aerial_image_of_Lake_Brienz_(view_from_the_southwest).jpg",
+    "bytes": 2562243
+  },
+  "charles-bridge": {
+    "article": "Charles Bridge",
+    "file": "Prague_07-2016_view_from_Lesser_Town_Tower_of_Charles_Bridge_img3.jpg",
+    "bytes": 3515029
+  },
+  "region-north": {
+    "article": "Lofoten",
+    "file": "Moskenes_Reinebringen_lub_2025-07-21_img09_Aussicht.jpg",
+    "bytes": 2133125
+  },
+  "cinque-terre": {
+    "article": "Cinque Terre",
+    "file": "Cinque_Terre_(Italy,_October_2020)_-_24_(50543603956).jpg",
+    "bytes": 2778704
+  },
+  "belem-tower": {
+    "article": "Belém Tower",
+    "file": "Torre_Belém_April_2009-4a.jpg",
+    "bytes": 3833868
+  },
+  "country-poland": {
+    "article": "Wawel Castle",
+    "file": "Wawel_(4).jpg",
+    "bytes": 2371570
+  },
+  "geirangerfjord": {
+    "article": "Geirangerfjord",
+    "file": "Geirangerfjord_.jpg",
+    "bytes": 2729803
+  },
+  "tuscany": {
+    "article": "Val d'Orcia",
+    "file": "I_cipressi_della_Val_D'Orcia.jpg",
+    "bytes": 2946097
+  },
+  "story-andalusia": {
+    "article": "Andalusia",
+    "file": "Flag_of_Andalucía.svg",
+    "bytes": 400122
+  },
+  "extra-black-forest": {
+    "article": "Black Forest",
+    "file": "Blick_vom_Hohfelsen.jpg",
+    "bytes": 2505216
+  },
+  "extra-florence": {
+    "article": "Florence",
+    "file": "Firenze_-_Piazzale_Michelangelo,_Firenze,_Italy_-_April_6,_2015_02.jpg",
+    "bytes": 2240920
+  },
+  "country-iceland": {
+    "article": "Iceland",
+    "file": "Flag_of_Iceland.svg",
+    "bytes": 15599
+  },
+  "region-west": {
+    "article": "Louvre",
+    "file": "Louvre_Museum_Wikimedia_Commons.jpg",
+    "bytes": 1369477
+  },
+  "country-uk": {
+    "article": "London",
+    "file": "London_Skyline_(125508655).jpeg",
+    "bytes": 771336
+  },
+  "story-greece": {
+    "article": "Parthenon",
+    "file": "The_Parthenon_in_Athens.jpg",
+    "bytes": 347181
+  },
+  "country-sweden": {
+    "article": "Stockholm",
+    "file": "Munkbroleden_with_Kornhamstorg_at_Gamla_Stan,_Stockholm,_Sweden_01.jpg",
+    "bytes": 3399757
+  },
+  "extra-santorini": {
+    "article": "Santorini",
+    "file": "2011_Dimos_Thiras.png",
+    "bytes": 255379
+  },
+  "extra-seville": {
+    "article": "Seville",
+    "file": "Sevilla_Cathedral_-_Southeast.jpg",
+    "bytes": 1458985
+  },
+  "extra-vienna": {
+    "article": "Vienna",
+    "file": "Palais_Schwarzenberg_Wien_Sept_2020_1.jpg",
+    "bytes": 3089900
+  },
+  "extra-porto": {
+    "article": "Porto",
+    "file": "Puente_Don_Luis_I,_Oporto,_Portugal,_2012-05-09,_DD_13.JPG",
+    "bytes": 2671784
+  },
+  "extra-meteora": {
+    "article": "Meteora",
+    "file": "Meteora's_monastery_2.jpg",
+    "bytes": 2422768
+  },
+  "country-ireland": {
+    "article": "Cliffs of Moher",
+    "file": "Cliffs-Of-Moher-OBriens-From-South.JPG",
+    "bytes": 3317265,
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Bjørn Christian Tørrissen",
+    "credit": "Own work by uploader, http://bjornfree.com/galleries.html",
+    "page": "https://commons.wikimedia.org/wiki/File:Cliffs-Of-Moher-OBriens-From-South.JPG"
+  },
+  "region-south": {
+    "article": "Amalfi Coast",
+    "file": "Amalfi_Coast_(Italy,_October_2020)_-_75_(50558355441).jpg",
+    "bytes": 2695220
+  },
+  "country-denmark": {
+    "article": "Nyhavn",
+    "file": "The_Nyhavn_Canal_3.jpg",
+    "bytes": 3798952
+  },
+  "extra-faroe": {
+    "article": "Faroe Islands",
+    "file": "Flag_of_the_Faroe_Islands.svg",
+    "bytes": 25354
+  },
+  "extra-bruges": {
+    "article": "Bruges",
+    "file": "Brügge_Blick_vom_Belfried_4.jpg",
+    "bytes": 2031387
+  }
+}

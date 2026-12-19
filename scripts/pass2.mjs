@@ -1,0 +1,22 @@
+import { chromium } from 'playwright';
+const OUT='/downloads/europa'; const URL='http://localhost:4173/';
+const log=[]; const b=await chromium.launch();
+const d={viewport:{width:1440,height:900},deviceScaleFactor:1};
+const m={viewport:{width:390,height:844},deviceScaleFactor:2,isMobile:true,hasTouch:true};
+const run=async(name,opts,fn)=>{const c=await b.newContext(opts);const p=await c.newPage();
+ p.on('console',x=>{if(x.type()==='error')log.push(name+': '+x.text())});
+ p.on('pageerror',e=>log.push(name+' PAGEERROR: '+e.message));
+ await p.goto(URL,{waitUntil:'networkidle'});await p.waitForTimeout(3000);
+ await fn(p); await p.screenshot({path:`${OUT}/${name}.png`}); await c.close();};
+
+await run('12-stories',d,async p=>{await p.evaluate(()=>{const e=document.getElementById('stories');window.scrollTo(0,e.offsetTop+300)});await p.waitForTimeout(1600);});
+await run('13-journey',d,async p=>{await p.evaluate(()=>{const e=document.getElementById('journey');window.scrollTo(0,e.offsetTop+400)});await p.waitForTimeout(1600);});
+await run('14-interlude',d,async p=>{await p.evaluate(()=>{const e=document.getElementById('worlds');window.scrollTo(0,e.offsetTop)});await p.waitForTimeout(1600);});
+await run('15-map-ar',d,async p=>{await p.click('button[aria-label="Switch language"]');await p.waitForTimeout(1200);
+  await p.evaluate(()=>{const e=document.getElementById('map');window.scrollTo(0,e.offsetTop+120)});await p.waitForTimeout(1400);
+  const paths=await p.$$('.map-svg path'); if(paths[2]){await paths[2].click();await p.waitForTimeout(1200);}});
+await run('16-journey-ar-mobile',m,async p=>{await p.click('button[aria-label="Switch language"]');await p.waitForTimeout(1200);
+  await p.evaluate(()=>{const e=document.getElementById('journey');window.scrollTo(0,e.offsetTop+200)});await p.waitForTimeout(1600);});
+await run('17-stories-mobile',m,async p=>{await p.evaluate(()=>{const e=document.getElementById('stories');window.scrollTo(0,e.offsetTop+260)});await p.waitForTimeout(1600);});
+await b.close();
+console.log(log.length?'ERRORS '+log.join(' | '):'no console errors');
