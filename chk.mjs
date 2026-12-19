@@ -2,11 +2,11 @@ import { chromium } from 'playwright';
 const b = await chromium.launch();
 const out = {};
 const cases = [
-  ['390x844-ar', { width: 390, height: 844 }, true, 'ar', false],
-  ['360x640-ar-bigfont', { width: 360, height: 640 }, true, 'ar', true],
-  ['360x560-en', { width: 360, height: 560 }, true, 'en', false],
   ['1440x900-en', { width: 1440, height: 900 }, false, 'en', false],
   ['1440x900-ar', { width: 1440, height: 900 }, false, 'ar', false],
+  ['1280x720-en-bigfont', { width: 1280, height: 720 }, false, 'en', true],
+  ['1536x730-ar', { width: 1536, height: 730 }, false, 'ar', false],
+  ['390x844-ar', { width: 390, height: 844 }, true, 'ar', false],
 ];
 for (const [tag, vp, mob, lang, big] of cases) {
   const ctx = await b.newContext({ viewport: vp, isMobile: mob, hasTouch: mob });
