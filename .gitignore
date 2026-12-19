@@ -3,3 +3,10 @@ dist/
 *.tsbuildinfo
 .DS_Store
 .vite/
+probe*.mjs
+measure*.mjs
+rtl-test.mjs
+live-*.mjs
+disc.mjs
+stall.mjs
+modal-test.mjs
