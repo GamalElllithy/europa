@@ -10,3 +10,5 @@ live-*.mjs
 disc.mjs
 stall.mjs
 modal-test.mjs
+chk.mjs
+diag.mjs
