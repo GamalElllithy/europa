@@ -19,8 +19,12 @@ export default function HiddenBeauty() {
 
     const ctx = gsap.context(() => {
       const getDistance = () => Math.max(0, tr.scrollWidth - window.innerWidth + 40);
+      // In RTL the flex track lays out right-to-left and overflows to the left,
+      // so the scrub has to travel the other way to reveal the next frame.
+      const travel = () =>
+        (getComputedStyle(document.documentElement).direction === 'rtl' ? 1 : -1) * getDistance();
       const tween = gsap.to(tr, {
-        x: () => -getDistance(),
+        x: () => travel(),
         ease: 'none',
         scrollTrigger: {
           trigger: section,
@@ -39,7 +43,7 @@ export default function HiddenBeauty() {
       return () => tween.kill();
     }, section);
     return () => ctx.revert();
-  }, [reduceMotion]);
+  }, [reduceMotion, lang]);
 
   return (
     <section id="hidden" ref={wrap} className="hz" style={{ background: 'var(--surface)' }}>
